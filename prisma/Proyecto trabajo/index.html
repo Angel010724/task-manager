@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link href="https://unpkg.com/tailwindcss@^2/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-800">
+    <main>
+    <section aria-labelledby="titulo-login">
+
+    <form action="/login" method="post" novalidate class="bg-gray-400 w-80 mx-auto mt-8 rounded-lg p-6 ">
+        <!-- Usuario -->
+        <div>
+        <label for="usuario">Usuario</label>
+        <input class="border border-gray-800 w-full px-3 py-2 mb-4 rounded-md"
+            id="usuario"
+            name="username"
+            type="text"
+            inputmode="email"
+            autocomplete="username"
+            required
+            placeholder="tu@correo.com o usuario"
+        />
+        </div>
+
+        <!-- Contraseña -->
+        <div>
+        <label for="contrasena">Contraseña</label>
+        <input class="border border-gray-800 w-full px-3 py-2 mb-4 rounded-md"
+            id="contrasena"
+            name="password"
+            type="password"
+            autocomplete="current-password"
+            required
+            placeholder="••••••••"
+        />
+        </div>
+
+        <!-- Acciones -->
+        <div>
+        <button class="bg -blue-500 w-full py-2 text-white rounded-md" type="submit">Ingresar</button>
+        </div>
+
+        <!-- Enlaces auxiliares -->
+        <nav aria-label="Ayuda de acceso">
+        <a class="hover:bg-blue-600 " href="/olvide-mi-contrasena">Olvidé mi contraseña</a>
+        <span> | </span>
+        <a href="/crear-cuenta">Crear cuenta</a>
+        </nav>
+    </form>
+    </section>
+</main>
+</body>
+</body>
+</html>
